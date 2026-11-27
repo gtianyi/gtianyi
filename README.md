@@ -1,7 +1,7 @@
 ### Welcome Guys! 👋
 
-I am Tianyi - A Senior Research Scientist at Motional, US.   
-I became a research scientist by following my passion for AI and Robotics. 
+I am Tianyi - A Staff Software Engineer at Symbotic, US.   
+I build multi-robot routing for warehouse automation, following my passion for AI and Robotics. 
 
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/gutianyi/)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:gu@cs.unh.edu)
@@ -19,7 +19,7 @@ I became a research scientist by following my passion for AI and Robotics.
   <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
   <br />  
   <code><img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Neovim-logo.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/docker/docker-ar21.svg"></code>
+  <code><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cursor/ffffff"><img width="10%" alt="Cursor" src="https://cdn.simpleicons.org/cursor/000000"></picture></code>
   <code><img width="10%" src="https://www.vectorlogo.zone/logos/json/json-ar21.svg"></code>
   <br />
   <code><img width="10%" src="https://cdn.freebiesupply.com/logos/large/2x/jenkins-logo-png-transparent.png"></code>
