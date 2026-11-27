@@ -19,7 +19,7 @@ I build multi-robot routing for warehouse automation, following my passion for A
   <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
   <br />  
   <code><img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Neovim-logo.svg"></code>
-  <code><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cursor/ffffff"><img width="4%" alt="Cursor" src="https://cdn.simpleicons.org/cursor/000000"></picture></code>
+  <code><picture><source media="(prefers-color-scheme: dark)" srcset="cursor-dark.svg"><img width="10%" alt="Cursor" src="cursor-light.svg"></picture></code>
   <code><img width="10%" src="https://www.vectorlogo.zone/logos/json/json-ar21.svg"></code>
   <br />
   <code><img width="10%" src="https://cdn.freebiesupply.com/logos/large/2x/jenkins-logo-png-transparent.png"></code>
